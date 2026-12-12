@@ -23,7 +23,7 @@ nav a{margin-right:12px}hr{margin:2em 0;border:0;border-top:1px solid #c9d1dc}
 <li>The game itself does not collect, send or sell any personal data. It has no account, no login and no in-app purchases.</li>
 <li>Your game progress (coin balance, settings, daily free-card counters) is stored only on your device. Deleting the app removes it.</li>
 <li>The only third-party component is Google AdMob (including Google's User Messaging Platform consent SDK), used to show an optional rewarded video when you tap "Free coins". Google may collect the data listed in section 3.</li>
-<li>We request non-personalized ads. The app does not show the App Tracking Transparency prompt, does not read the advertising identifier (IDFA) and does not track you across other companies' apps and websites.</li>
+<li>We request non-personalized ads. Before the first ad the app shows Apple's App Tracking Transparency prompt. If you allow it, Google can read your device's advertising identifier (IDFA) and may use it for what Apple calls tracking; if you decline, the identifier is not available to Google. You get ads and free coins either way.</li>
 </ul>
 
 <h2>2. What the game stores on your device</h2>
@@ -38,6 +38,7 @@ nav a{margin-right:12px}hr{margin:2em 0;border:0;border-top:1px solid #c9d1dc}
 <tr><td>Other product interactions (for example ad interactions)</td><td>Usage</td><td>Improving advertising performance</td></tr>
 <tr><td>Crash logs</td><td>Diagnostics</td><td>Diagnosing problems and improving the SDK</td></tr>
 <tr><td>Performance data (launch time, hang rate, energy usage)</td><td>Performance</td><td>Evaluating behavior, features, and displaying ads</td></tr>
+<tr><td>Other diagnostic data</td><td>Diagnostics</td><td>Advertising and analytics</td></tr>
 <tr><td>Coarse (approximate) location, for example derived from the IP address</td><td>Location</td><td>Advertising (only if allowed; the app does not request location permission)</td></tr>
 </table>
 <p>The device IP address is also necessarily sent to Google when an ad is requested. We have not independently verified how Google processes each item; see Google's policies below.</p>
@@ -45,7 +46,7 @@ nav a{margin-right:12px}hr{margin:2em 0;border:0;border-top:1px solid #c9d1dc}
 <p>More information: <a href="https://policies.google.com/privacy">Google Privacy Policy</a>, <a href="https://policies.google.com/technologies/partner-sites">How Google uses data from sites or apps that use its services</a>, <a href="https://developers.google.com/admob/ios/data-disclosure">AdMob iOS data disclosure</a>.</p>
 
 <h2>4. Tracking and personalized ads</h2>
-<p>Ad requests are set to non-personalized. We do not ask for tracking permission, do not read the advertising identifier and do not combine data from this game with data from other companies' apps or websites for advertising purposes.</p>
+<p>Ad requests are set to non-personalized. Google states that the device identifier collected by its ads SDK may be used for tracking, meaning it may be linked with data from other companies' apps and websites for advertising or ad measurement. For that reason the app asks for your permission with Apple's tracking prompt before the first ad. You can change your answer at any time in the iOS Settings app under Privacy &amp; Security &gt; Tracking. Long Studio itself does not receive the identifier and does not combine data about you.</p>
 
 <h2>5. Virtual coins</h2>
 <!--scan-allow-start-->
@@ -73,7 +74,7 @@ nav a{margin-right:12px}hr{margin:2em 0;border:0;border-top:1px solid #c9d1dc}
 <li>游戏本身不收集、不发送、不出售任何个人数据。没有账号、不需要登录、没有应用内购买。</li>
 <li>你的游戏进度（金币余额、设置、当天免费卡次数）只保存在你的设备上，删除 App 即清除。</li>
 <li>唯一的第三方组件是 Google AdMob（含 Google 用户消息平台 UMP 同意管理 SDK），用于在你点击“免费金币”后展示自愿观看的激励视频。Google 可能收集第 3 节所列数据。</li>
-<li>我们请求非个性化广告。App 不弹出“跟踪”授权提示，不读取广告标识符（IDFA），不会在其他公司的 App 和网站之间跟踪你。</li>
+<li>我们请求非个性化广告。首次展示广告前，App 会弹出苹果的“跟踪”授权提示。你允许后，Google 可以读取本设备的广告标识符（IDFA），并可能将其用于苹果所定义的“跟踪”；你拒绝时，Google 无法获得该标识符。无论选哪一项，都可以照常看广告领取免费金币。</li>
 </ul>
 
 <h2>2. 游戏保存在你设备上的内容</h2>
@@ -88,6 +89,7 @@ nav a{margin-right:12px}hr{margin:2em 0;border:0;border-top:1px solid #c9d1dc}
 <tr><td>其他产品交互（例如广告交互）</td><td>使用情况</td><td>提升广告效果</td></tr>
 <tr><td>崩溃日志</td><td>诊断</td><td>诊断问题、改进 SDK</td></tr>
 <tr><td>性能数据（启动时间、卡死率、能耗）</td><td>性能</td><td>评估行为与功能、展示广告</td></tr>
+<tr><td>其他诊断数据</td><td>诊断</td><td>广告和分析</td></tr>
 <tr><td>粗略位置（例如由 IP 地址推断）</td><td>位置</td><td>广告（仅在允许时；App 不申请定位权限）</td></tr>
 </table>
 <p>请求广告时，设备的 IP 地址也必然会发送给 Google。我们没有独立核实 Google 对每一项的具体处理方式，请参阅下方 Google 的政策。</p>
@@ -95,7 +97,7 @@ nav a{margin-right:12px}hr{margin:2em 0;border:0;border-top:1px solid #c9d1dc}
 <p>更多信息：<a href="https://policies.google.com/privacy">Google 隐私权政策</a>、<a href="https://policies.google.com/technologies/partner-sites">Google 如何使用使用其服务的网站或应用中的数据</a>、<a href="https://developers.google.com/admob/ios/data-disclosure">AdMob iOS 数据披露</a>。</p>
 
 <h2>4. 跟踪与个性化广告</h2>
-<p>广告请求设为非个性化。我们不请求跟踪授权，不读取广告标识符，也不会为广告目的把本游戏的数据与其他公司 App 或网站的数据合并。</p>
+<p>广告请求设为非个性化。Google 说明其广告 SDK 收集的设备标识符可能用于跟踪，即可能为广告或广告效果衡量而与其他公司 App 和网站的数据关联。因此 App 会在首次展示广告前通过苹果的跟踪授权提示征求你的许可。你可以随时在 iOS“设置”的“隐私与安全性 &gt; 跟踪”中更改选择。Long Studio 自己不会收到该标识符，也不会合并关于你的数据。</p>
 
 <h2>5. 虚拟金币</h2>
 <!--scan-allow-start-->
